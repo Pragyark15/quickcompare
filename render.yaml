@@ -1,0 +1,18 @@
+# Render Blueprint: New > Blueprint > pick this repo.
+# Demo deployment: SQLite inside the container with the demo accounts seeded,
+# so reviewers can log in. Data resets when the service restarts.
+services:
+  - type: web
+    name: quickcompare
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: APP_ENV
+        value: development
+      - key: SEED_DEMO_DATA
+        value: "true"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: REFRESH_MINUTES
+        value: "15"
