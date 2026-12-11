@@ -1,0 +1,53 @@
+{
+ "note": "Sample data, not real platform prices",
+ "pages": [
+  {
+   "items": [
+    {
+     "id": "z-milk",
+     "title": "Amul Milk 500 ml Pouch",
+     "price": 32,
+     "mrp": 35,
+     "available": true,
+     "image_url": "/images/milk.svg"
+    },
+    {
+     "id": "z-salt",
+     "title": "Tata Salt Iodised 1 kg",
+     "price": 26,
+     "mrp": 30,
+     "available": true,
+     "image_url": "/images/salt.svg"
+    },
+    {
+     "id": "z-atta",
+     "title": "Aashirvaad Whole Wheat Atta 5 kg",
+     "price": 259,
+     "mrp": 290,
+     "available": true,
+     "image_url": "/images/atta.svg"
+    }
+   ]
+  },
+  {
+   "items": [
+    {
+     "id": "z-oil",
+     "title": "Fortune Refined Oil 1 L",
+     "price": 149,
+     "mrp": 165,
+     "available": true,
+     "image_url": "/images/oil.svg"
+    },
+    {
+     "id": "z-noodles",
+     "title": "Maggi 70 g Pack",
+     "price": 15,
+     "mrp": 15,
+     "available": true,
+     "image_url": "/images/noodles.svg"
+    }
+   ]
+  }
+ ]
+}

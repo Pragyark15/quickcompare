@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Practice store (JavaScript)</title></head>
+<body>
+  <ul id="list"></ul>
+  <script>
+    fetch("api/products.json").then(r => r.json()).then(data => {
+      for (const item of data.items) {
+        const li = document.createElement("li");
+        li.textContent = item.title + " - " + item.price;
+        document.getElementById("list").append(li);
+      }
+    });
+  </script>
+</body></html>

@@ -1,0 +1,5 @@
+{"items": [
+  {"id": "z1", "title": "Amul Milk 500 ml", "price": 32, "mrp": 35},
+  {"id": "z2", "title": "Tata Salt 1 kg", "price": 26, "mrp": 28},
+  {"id": "z3", "title": "Maggi Noodles 70 g", "price": 15, "available": false}
+], "next": null}

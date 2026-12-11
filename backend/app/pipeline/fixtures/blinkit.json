@@ -1,0 +1,53 @@
+{
+ "note": "Sample data, not real platform prices",
+ "pages": [
+  {
+   "items": [
+    {
+     "id": "b-milk",
+     "title": "Amul Milk 500ml",
+     "price": 34,
+     "mrp": 35,
+     "available": true,
+     "image_url": "/images/milk.svg"
+    },
+    {
+     "id": "b-salt",
+     "title": "Tata Salt 1kg",
+     "price": 28,
+     "mrp": 30,
+     "available": true,
+     "image_url": "/images/salt.svg"
+    },
+    {
+     "id": "b-atta",
+     "title": "Aashirvaad Atta 5kg",
+     "price": 265,
+     "mrp": 290,
+     "available": true,
+     "image_url": "/images/atta.svg"
+    }
+   ]
+  },
+  {
+   "items": [
+    {
+     "id": "b-oil",
+     "title": "Fortune Oil 1L",
+     "price": 145,
+     "mrp": 165,
+     "available": true,
+     "image_url": "/images/oil.svg"
+    },
+    {
+     "id": "b-noodles",
+     "title": "Maggi 70g",
+     "price": 14,
+     "mrp": 15,
+     "available": true,
+     "image_url": "/images/noodles.svg"
+    }
+   ]
+  }
+ ]
+}
