@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.db
+.env
+node_modules/
+# frontend/dist is committed on purpose so the app runs without Node.js
