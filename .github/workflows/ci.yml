@@ -1,0 +1,25 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: ci
+          POSTGRES_DB: qc_test
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 3s --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: pip install -r backend/requirements-dev.txt
+      - run: cd backend && pytest
+      - run: cd backend && TEST_DATABASE_URL=postgresql://postgres:ci@localhost:5432/qc_test pytest
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: cd frontend && npm ci && npm test && npm run build
+      - run: playwright install --with-deps chromium
+      - run: pytest e2e -c backend/pytest.ini --rootdir .
